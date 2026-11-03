@@ -79,16 +79,16 @@ function initStatusBadge() {
     const hour = now.getHours();
     const minute = now.getMinutes();
     
-    // Horário de funcionamento: todos os dias das 12:00 às 22:00
-    const openTime = 12 * 60; // 12:00 em minutos
-    const closeTime = 22 * 60; // 22:00 em minutos
+    // Horário de funcionamento do Delivery: todos os dias das 13:00 às 21:00
+    const openTime = 13 * 60; // 13:00 em minutos
+    const closeTime = 21 * 60; // 21:00 em minutos
     const currentMinutes = hour * 60 + minute;
     
     if (currentMinutes >= openTime && currentMinutes < closeTime) {
-      badge.textContent = "● Aberto Agora — Pedidos Liberados";
+      badge.textContent = "● Aberto Agora — Pedidos Liberados (13h às 21h)";
       badge.className = "badge open";
     } else {
-      badge.textContent = "Fechado agora (Abrimos todos os dias às 12:00)";
+      badge.textContent = "Fechado agora (Delivery: 13:00 às 21:00)";
       badge.className = "badge closed";
     }
   }
