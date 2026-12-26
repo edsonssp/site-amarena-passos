@@ -124,7 +124,7 @@
         .map(
           (item, idx) => `
           <article class="item-card" style="--i:${idx}" data-item-index="${idx}" tabindex="0" role="button" aria-label="Ampliar foto de ${item.name}">
-            <div class="item-media">
+            <div class="item-media ${item.studio ? "is-studio" : ""}">
               <img src="${item.image}" alt="${item.name}" loading="lazy">
               <span class="item-tag">${item.tag}</span>
               <span class="item-zoom-badge" aria-hidden="true">⤢</span>
@@ -248,6 +248,9 @@
 
     img.src = item.image;
     img.alt = item.name;
+    if (img.parentElement) {
+      img.parentElement.classList.toggle("is-studio", Boolean(item.studio));
+    }
     if (tag) tag.textContent = item.tag || cat.shortLabel;
     title.textContent = item.name;
     desc.textContent = item.desc;

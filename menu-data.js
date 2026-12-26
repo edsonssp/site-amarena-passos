@@ -1,5 +1,5 @@
 // =====================================================================
-// VITRINE AMARENA SORVETES PASSOS — Dados organizados por categoria
+// VITRINE AMARENA SORVETES PASSOS — 7 Categorias Completas com Fotos Reais
 // Sem preços fixos (valores sempre atualizados no App: amarenapassos.com.br)
 // =====================================================================
 
@@ -69,68 +69,250 @@ window.AMARENA_CATEGORIES = [
   },
   {
     id: "acai",
-    label: "Açaí no Copo & Tigela",
-    shortLabel: "Açaí",
+    label: "Açaí: Copo, Barca & Especiais",
+    shortLabel: "Açaí & Barca",
     eyebrow: "Cremoso & bem recheado",
-    cover: "assets/images/vitrine/acai-tigela-morango.jpg",
-    summary: "Açaí puro e cremoso servido na tigela ou no copo oficial Amarena, com frutas frescas, cremes e sorvete grátis.",
+    cover: "assets/images/vitrine/acai-barca.jpg",
+    summary: "Do copo oficial Amarena com sorvete grátis às montagens especiais na loja: Barca, Vulcão e Banheirinha de Açaí.",
     ctaLabel: "Montar meu Açaí no App",
     ctaType: "app",
     items: [
       {
-        name: "Açaí na Tigela c/ Morango",
-        tag: "Na loja & Delivery",
-        desc: "Açaí cremoso finalizado com creme de Ninho e morangos frescos selecionados.",
-        image: "assets/images/vitrine/acai-tigela-morango.jpg"
+        name: "Barca de Açaí",
+        tag: "Para compartilhar",
+        desc: "Barca caprichada (P 550ml ou G 1,2L) com frutas frescas, cremes, adicionais e sorvete.",
+        image: "assets/images/vitrine/acai-barca.jpg",
+        studio: true
+      },
+      {
+        name: "Vulcão de Açaí",
+        tag: "Na loja",
+        desc: "Montagem especial rodeada de morango, uva verde, manga e adicionais à sua escolha.",
+        image: "assets/images/vitrine/acai-vulcao.jpg",
+        studio: true
+      },
+      {
+        name: "Banheirinha de Açaí",
+        tag: "Ninho ou Nutella",
+        desc: "Açaí cremoso na banheirinha com mousse de chocolate ou Ninho, frutas e adicionais.",
+        image: "assets/images/vitrine/acai-banheirinha-nutella.jpg",
+        studio: true
+      },
+      {
+        name: "Açaí Pistache & Morango",
+        tag: "Premium",
+        desc: "Tigela de açaí puro finalizada com creme de pistache aveludado e morangos frescos.",
+        image: "assets/images/vitrine/acai-tigela-pistache.jpg",
+        studio: true
+      },
+      {
+        name: "Açaí no Copo Amarena",
+        tag: "Delivery & Loja",
+        desc: "Copos de 300ml, 400ml, 500ml e 700ml montados do seu jeito com sorvete grátis.",
+        image: "assets/images/vitrine/acai-trio-maos.jpg"
       },
       {
         name: "Açaí de Frutas Frescas",
         tag: "Refrescante",
-        desc: "Copo Amarena com morango fresco, uva verde sem caroço, granola e chocolate.",
+        desc: "Copo oficial com morango fresco, uva verde sem caroço, granola crocante e chocolate.",
         image: "assets/images/vitrine/acai-copo-frutas.jpg"
-      },
-      {
-        name: "Açaí Premium Pistache",
-        tag: "Premium",
-        desc: "Camadas generosas com creme de pistache, Oreo, beijinho e morango.",
-        image: "assets/images/vitrine/acai-copo-pistache.jpg"
-      },
-      {
-        name: "Açaí Ninho & Nutella",
-        tag: "Mais pedido",
-        desc: "O campeão de pedidos: creme de Ninho, Nutella, Oreo, beijinho e banana.",
-        image: "assets/images/vitrine/acai-copo-ninho-nutella.jpg"
-      },
-      {
-        name: "Açaí Ninho c/ Ouro Branco",
-        tag: "Irresistível",
-        desc: "Com sorvete de Ninho Trufado, creme de morango, leite em pó e Ouro Branco.",
-        image: "assets/images/vitrine/acai-copo-morango-ouro.jpg"
-      },
-      {
-        name: "Açaí na Tigela c/ Chocolate",
-        tag: "Caprichado",
-        desc: "Creme aveludado de Ninho e pedaços crocantes de chocolate sobre açaí puro.",
-        image: "assets/images/vitrine/acai-tigela-choc.jpg"
       }
     ],
     extraFlavors: [
-      "Copos de 300ml, 400ml, 500ml e 700ml",
-      "Tigelas de 500ml e 800ml",
-      "Sorvete grátis no seu açaí",
+      "Banheirinha Ninho & Banheirinha Nutella",
+      "Açaí do Dono & Açaí da Dona",
+      "Copos 300/400/500/700ml · Tigelas 500/800ml",
       "Mais de 20 adicionais no App"
     ]
   },
   {
+    id: "tacas",
+    label: "Taças Tradicionais & Especiais",
+    shortLabel: "Taças",
+    eyebrow: "Montadas na hora",
+    cover: "assets/images/vitrine/taca-ursinho.jpg",
+    summary: "Nossas taças famosas montadas na hora com sorvete artesanal, cremes nobres, frutas frescas e chocolates.",
+    ctaLabel: "Perguntar no WhatsApp",
+    ctaType: "whatsapp",
+    items: [
+      {
+        name: "Taça Kinder Bueno",
+        tag: "Campeã na loja",
+        desc: "Sorvete artesanal, creme de avelã, chantilly, morangos frescos e Kinder Bueno.",
+        image: "assets/images/vitrine/taca-kinder-limpa.jpg"
+      },
+      {
+        name: "Taça Laka Oreo",
+        tag: "Cremosa",
+        desc: "Chocolate branco cremoso com biscoito Oreo triturado, morangos e sorvete artesanal.",
+        image: "assets/images/vitrine/taca-laka-limpa.jpg"
+      },
+      {
+        name: "Taça Ursinho",
+        tag: "Sucesso kids",
+        desc: "Taça divertida decorada com orelhinhas de Oreo, chantilly, chocolate e confetes.",
+        image: "assets/images/vitrine/taca-ursinho.jpg",
+        studio: true
+      },
+      {
+        name: "Banana Split",
+        tag: "Tradicional",
+        desc: "Três bolas de sorvete artesanal, banana fresca, caldas, chantilly, cerejas e biju.",
+        image: "assets/images/vitrine/taca-banana-split.jpg",
+        studio: true
+      },
+      {
+        name: "Sundae Clássico",
+        tag: "Clássico",
+        desc: "Sorvete cremoso com calda generosa, chantilly, cereja e tubinho crocante.",
+        image: "assets/images/vitrine/taca-sundae.jpg"
+      },
+      {
+        name: "Vaca Preta",
+        tag: "Refrescante",
+        desc: "A clássica combinação de sorvete cremoso de creme com refrigerante gelado.",
+        image: "assets/images/vitrine/taca-vaca-preta.jpg"
+      }
+    ],
+    extraFlavors: [
+      "Servimos todas as taças todos os dias na loja (12h às 22h)",
+      "Escolha os sabores de sorvete da pista"
+    ]
+  },
+  {
+    id: "cafes",
+    label: "Amarena Café, Frapês & Croissants",
+    shortLabel: "Frapês & Café",
+    eyebrow: "Gelados & quentes",
+    cover: "assets/images/vitrine/cafe-frapes-trio.jpg",
+    summary: "Cafés gelados batidos com nosso sorvete artesanal, croissants recheados com sorvete e cafés especiais na loja.",
+    ctaLabel: "Conferir no WhatsApp",
+    ctaType: "whatsapp",
+    items: [
+      {
+        name: "Trio de Cafés Gelados",
+        tag: "Refrescantes",
+        desc: "Frapê de Café, Café com Chocolate e Capuccino Gelado batidos com sorvete e chantilly.",
+        image: "assets/images/vitrine/cafe-frapes-trio.jpg",
+        studio: true
+      },
+      {
+        name: "Frapê de Café c/ Caramelo",
+        tag: "Mais pedido",
+        desc: "Sorvete de creme batido com café, cobertura de caramelo, chantilly e castanhas.",
+        image: "assets/images/vitrine/cafe-frape-caramelo.jpg",
+        studio: true
+      },
+      {
+        name: "Café Gelado c/ Chocolate",
+        tag: "Cremoso",
+        desc: "Sorvete de chocolate batido com café, calda de chocolate, chantilly e raspas.",
+        image: "assets/images/vitrine/cafe-gelado-choc.jpg",
+        studio: true
+      },
+      {
+        name: "Croissant Especial Pistache",
+        tag: "Monte do seu jeito",
+        desc: "Croissant quentinho recheado com sorvete, ganache de pistache e morangos frescos.",
+        image: "assets/images/vitrine/cafe-croissant-pistache.jpg",
+        studio: true
+      },
+      {
+        name: "Croissant Especial Nutella",
+        tag: "Irresistível",
+        desc: "Croissant artesanal com creme de avelã, banana fresca e sorvete à sua escolha.",
+        image: "assets/images/vitrine/cafe-croissant-nutella.jpg",
+        studio: true
+      },
+      {
+        name: "Expresso c/ Mini Sorvete",
+        tag: "Amarena Café",
+        desc: "Café expresso curto ou longo servido com uma mini casquinha do nosso sorvete.",
+        image: "assets/images/vitrine/cafe-expresso-sorvete.jpg",
+        studio: true
+      }
+    ],
+    extraFlavors: [
+      "Capuccino Gelado",
+      "Capuccino com borda de Doce de Leite ou Nutella",
+      "Afogatto (expresso + sorvete)",
+      "Croissant c/ Requeijão e Geleia de Morango"
+    ]
+  },
+  {
+    id: "sobremesas",
+    label: "Sobremesas Especiais & Quentes",
+    shortLabel: "Sobremesas",
+    eyebrow: "Experiência na loja",
+    cover: "assets/images/vitrine/brownie-chapa-limpo.jpg",
+    summary: "O contraste perfeito entre sobremesas quentes preparadas na hora e a cremosidade do nosso sorvete artesanal.",
+    ctaLabel: "Perguntar no WhatsApp",
+    ctaType: "whatsapp",
+    items: [
+      {
+        name: "Brownie na Chapa",
+        tag: "Servido quente",
+        desc: "Brownie artesanal na chapa quente com calda borbulhando, castanha e sorvete.",
+        image: "assets/images/vitrine/brownie-chapa-limpo.jpg",
+        studio: true
+      },
+      {
+        name: "Grand Gâteau",
+        tag: "Exclusivo",
+        desc: "Bolo quente recheado com sorvete, ganache de chocolate e frutas selecionadas.",
+        image: "assets/images/vitrine/sobremesa-grand-gateau.jpg"
+      },
+      {
+        name: "Petit Gâteau Clássico",
+        tag: "Clássico",
+        desc: "Bolinho de chocolate assado na hora com centro cremoso e bola de sorvete artesanal.",
+        image: "assets/images/vitrine/sobremesa-petit-gateau.jpg",
+        studio: true
+      },
+      {
+        name: "Strogonoff de Frutas",
+        tag: "Diferente",
+        desc: "Escolha 2 frutas frescas com calda cremosa, chocolate e bola de sorvete.",
+        image: "assets/images/vitrine/sobremesa-strogonoff.jpg",
+        studio: true
+      },
+      {
+        name: "Waffle com Frutas",
+        tag: "Caprichado",
+        desc: "Waffle quentinho servido com sorvete, morango, banana, ganache e chantilly.",
+        image: "assets/images/vitrine/sobremesa-waffle.jpg",
+        studio: true
+      },
+      {
+        name: "Fondue Amarena",
+        tag: "Para dividir",
+        desc: "Ganache de chocolate quente acompanhado de frutas, waffle, brownie, biju e marshmallow.",
+        image: "assets/images/vitrine/sobremesa-fondue.jpg",
+        studio: true
+      }
+    ],
+    extraFlavors: [
+      "Tortas de Sorvete sob encomenda (3 dias de antecedência)",
+      "Chocolate Quente & Matilda Cake na temporada fria"
+    ]
+  },
+  {
     id: "milkshakes",
-    label: "Milkshakes",
+    label: "Milkshakes Artesanais",
     shortLabel: "Milkshakes",
     eyebrow: "Batidos na hora",
-    cover: "assets/images/vitrine/milkshake-unicornio.jpg",
-    summary: "Ultra cremosos, preparados na hora com nosso próprio sorvete artesanal e caldas generosas.",
+    cover: "assets/images/vitrine/milkshake-trio.jpg",
+    summary: "Ultra cremosos, preparados na hora com nosso próprio sorvete artesanal, caldas nobres e chantilly.",
     ctaLabel: "Pedir Milkshake no App",
     ctaType: "app",
     items: [
+      {
+        name: "Milkshakes no Copo Amarena",
+        tag: "300 a 700ml",
+        desc: "Morango, Chocolate, Pistache, Ninho Trufado e Nutella batidos na hora.",
+        image: "assets/images/vitrine/milkshake-trio.jpg",
+        studio: true
+      },
       {
         name: "Milkshake Unicórnio",
         tag: "Sucesso visual",
@@ -140,7 +322,7 @@ window.AMARENA_CATEGORIES = [
       {
         name: "Milkshake Chocolate Belga",
         tag: "Clássico",
-        desc: "Sorvete de chocolate cremoso batido com calda intensa de chocolate.",
+        desc: "Sorvete de chocolate cremoso batido com calda intensa e chantilly.",
         image: "assets/images/vitrine/milkshake-choc-limpo.jpg"
       },
       {
@@ -148,27 +330,21 @@ window.AMARENA_CATEGORIES = [
         tag: "Favorito",
         desc: "Feito com nosso sorvete de Ninho Trufado e borda cremosa de chocolate.",
         image: "assets/images/vitrine/sorvete-ninho-branco.jpg"
-      },
-      {
-        name: "Milkshake Morango c/ Ninho",
-        tag: "Refrescante",
-        desc: "Equilíbrio perfeito entre o doce do leite Ninho e a fruta natural.",
-        image: "assets/images/vitrine/sorvete-morango-ninho.jpg"
       }
     ],
     extraFlavors: [
       "Tamanhos 300ml, 400ml, 500ml e 700ml",
-      "Sabores: Morango, Chocolate, Ninho Trufado, Nutella e mais"
+      "Adicionais: Chantilly, Creme de Ninho, Nutella e Ovomaltine"
     ]
   },
   {
-    id: "picoles",
-    label: "Picolés Artesanais",
-    shortLabel: "Picolés",
-    eyebrow: "Fruta de verdade & cremosos",
+    id: "zero",
+    label: "Picolés & Linha Zero Lactose",
+    shortLabel: "Picolés & Zero",
+    eyebrow: "Fruta de verdade & leves",
     cover: "assets/images/vitrine/picole-morango.jpg",
-    summary: "Linhas de frutas naturais, ao leite, recheados especiais e gourmet — frescor imediato para qualquer hora do dia.",
-    ctaLabel: "Ver picolés no App",
+    summary: "Picolés artesanais de frutas e ao leite, além da linha Zero Lactose refrescante feita com frutas naturais.",
+    ctaLabel: "Ver opções no App",
     ctaType: "app",
     items: [
       {
@@ -179,9 +355,17 @@ window.AMARENA_CATEGORIES = [
       },
       {
         name: "Picolé de Uva Natural",
-        tag: "Fruta pura",
+        tag: "Zero Lactose",
         desc: "Refrescante, intenso e feito com a fruta de verdade.",
-        image: "assets/images/vitrine/picole-uva.jpg"
+        image: "assets/images/vitrine/picole-uva.jpg",
+        studio: true
+      },
+      {
+        name: "Maracutaya (Pitaya + Maracujá)",
+        tag: "Zero Lactose",
+        desc: "Combinação tropical vibrante de pitaya rosa e maracujá fresco.",
+        image: "assets/images/vitrine/zero-maracutaya-limpo.jpg",
+        studio: true
       },
       {
         name: "Linha Frutas Embalada",
@@ -191,85 +375,8 @@ window.AMARENA_CATEGORIES = [
       }
     ],
     extraFlavors: [
-      "Frutas: Limão, Abacaxi, Maracujá, Melancia, Tangerina, Kiwi, Goiaba",
-      "Ao Leite: Coco, Chocolate, Milho Verde, Amendoim, Leite Condensado",
-      "Especiais & Gourmet: Skimo, Trufados e Recheados"
-    ]
-  },
-  {
-    id: "zero",
-    label: "Zero Lactose & Frutas",
-    shortLabel: "Zero Lactose",
-    eyebrow: "Leves & refrescantes",
-    cover: "assets/images/vitrine/zero-maracutaya-limpo.jpg",
-    summary: "Sabores à base de frutas frescas, leves e cheios de sabor — sem abrir mão da cremosidade Amarena.",
-    ctaLabel: "Consultar sabores no App",
-    ctaType: "app",
-    items: [
-      {
-        name: "Maracutaya (Pitaya + Maracujá)",
-        tag: "Zero Lactose",
-        desc: "Combinação tropical vibrante de pitaya rosa e maracujá fresco.",
-        image: "assets/images/vitrine/zero-maracutaya-limpo.jpg"
-      },
-      {
-        name: "Frutas Naturais no Palito",
-        tag: "Baixas calorias",
-        desc: "Opções leves de uva, limão, abacaxi com hortelã e morango.",
-        image: "assets/images/vitrine/picole-uva.jpg"
-      },
-      {
-        name: "Açaí com Frutas Frescas",
-        tag: "Natural",
-        desc: "Açaí cremoso combinado com morango, uva verde e granola.",
-        image: "assets/images/vitrine/acai-copo-frutas.jpg"
-      }
-    ],
-    extraFlavors: [
-      "Limão", "Morango", "Abacaxi com Hortelã", "Uva",
-      "Pink Lemonade", "Mirtilo", "Tangerina com Manjericão",
-      "Melão com Água de Coco", "Maracujá com Gengibre"
-    ]
-  },
-  {
-    id: "sobremesas",
-    label: "Taças & Sobremesas",
-    shortLabel: "Taças & Sobremesas",
-    eyebrow: "Experiência na loja",
-    cover: "assets/images/vitrine/taca-laka-limpa.jpg",
-    summary: "Taças montadas na hora, sobremesas quentes com sorvete artesanal e tortas sob encomenda.",
-    ctaLabel: "Perguntar no WhatsApp",
-    ctaType: "whatsapp",
-    items: [
-      {
-        name: "Taça Laka Oreo",
-        tag: "Campeã na loja",
-        desc: "Chocolate branco cremoso com biscoito Oreo crocante, morango e sorvete artesanal.",
-        image: "assets/images/vitrine/taca-laka-limpa.jpg"
-      },
-      {
-        name: "Taça Kinder Bueno",
-        tag: "Irresistível",
-        desc: "Sorvete artesanal, creme de avelã, chantilly, morangos e Kinder Bueno.",
-        image: "assets/images/vitrine/taca-kinder-limpa.jpg"
-      },
-      {
-        name: "Brownie na Chapa",
-        tag: "Servido quente",
-        desc: "Brownie artesanal na chapa quente com calda de chocolate e sorvete cremoso.",
-        image: "assets/images/vitrine/brownie-chapa-limpo.jpg"
-      },
-      {
-        name: "Torta de Sorvete (Encomenda)",
-        tag: "Sob encomenda",
-        desc: "Escolha o sabor e o recheio — encomende com mínimo de 3 dias de antecedência.",
-        image: "assets/images/vitrine/torta-sorvete-limpa.jpg"
-      }
-    ],
-    extraFlavors: [
-      "Também servimos Grand Gâteau e Petit Gâteau na loja",
-      "Taças e sobremesas todos os dias na loja (12h às 22h)",
-      "Tortas de sorvete sob encomenda pelo WhatsApp"
+      "Zero Lactose: Limão, Morango, Abacaxi c/ Hortelã, Uva, Pink Lemonade, Mirtilo, Tangerina c/ Manjericão, Melão c/ Água de Coco, Maracujá c/ Gengibre",
+      "Picolés ao Leite, Especiais & Gourmet na loja e no App"
     ]
   }
 ];

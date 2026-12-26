@@ -533,8 +533,8 @@ a {
 
 .category-showcase {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 10px;
   margin-bottom: 28px;
 }
 
@@ -710,6 +710,10 @@ a {
   object-fit: cover;
   object-position: center 22%;
   transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.item-media.is-studio img {
+  object-position: center center;
 }
 
 .item-card:hover .item-media img {
@@ -1271,6 +1275,10 @@ a {
   height: 100%;
   object-fit: cover;
   object-position: center 22%;
+}
+
+.lightbox-media.is-studio img {
+  object-position: center center;
 }
 
 .lightbox-tag {
