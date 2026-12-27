@@ -82,6 +82,38 @@
     });
   }
 
+  function getActionLink(cat, item) {
+    if (cat && cat.ctaType === "whatsapp") {
+      const label = item ? item.name : cat.label;
+      const prefix = cat.id === "tortas"
+        ? `Olá! Gostaria de encomendar a ${label} que vi no site da Amarena.`
+        : `Olá! Vi ${label} no site da Amarena e gostaria de saber mais.`;
+      return {
+        href: `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(prefix)}`,
+        isExternal: true,
+        btnText: cat.cardCtaLabel || "Chamar no WhatsApp"
+      };
+    }
+    const hash = (cat && cat.appHash) ? cat.appHash : "";
+    return {
+      href: `${config.appUrl}${hash}`,
+      isExternal: false,
+      btnText: (cat && cat.cardCtaLabel) || "Pedir agora"
+    };
+  }
+
+  function applyLinkAttrs(el, action) {
+    if (!el || !action) return;
+    el.href = action.href;
+    if (action.isExternal) {
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+    } else {
+      el.removeAttribute("target");
+      el.removeAttribute("rel");
+    }
+  }
+
   // 3. Renderizar apenas os itens da categoria selecionada (zero rolagem infinita)
   function selectCategory(catId, scrollToPanel = false) {
     const cat = categories.find((c) => c.id === catId) || categories[0];
@@ -110,19 +142,15 @@
 
     if (cta) {
       cta.textContent = cat.ctaLabel;
-      if (cat.ctaType === "whatsapp") {
-        cta.href = `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(
-          "Olá! Vi as Taças & Sobremesas no site da Amarena e gostaria de saber mais."
-        )}`;
-      } else {
-        cta.href = config.appUrl;
-      }
+      applyLinkAttrs(cta, getActionLink(cat, null));
     }
 
     if (grid) {
       grid.innerHTML = cat.items
-        .map(
-          (item, idx) => `
+        .map((item, idx) => {
+          const action = getActionLink(cat, item);
+          const extAttrs = action.isExternal ? 'target="_blank" rel="noopener noreferrer"' : "";
+          return `
           <article class="item-card" style="--i:${idx}" data-item-index="${idx}" tabindex="0" role="button" aria-label="Ampliar foto de ${item.name}">
             <div class="item-media ${item.studio ? "is-studio" : ""}">
               <img src="${item.image}" alt="${item.name}" loading="lazy">
@@ -132,11 +160,18 @@
             <div class="item-body">
               <h4>${item.name}</h4>
               <p>${item.desc}</p>
+              <a class="item-order-btn ${action.isExternal ? "is-wa" : ""}" href="${action.href}" ${extAttrs}>
+                ${action.btnText} <span aria-hidden="true">→</span>
+              </a>
             </div>
           </article>
-        `
-        )
+        `;
+        })
         .join("");
+
+      grid.querySelectorAll(".item-order-btn").forEach((btn) => {
+        btn.addEventListener("click", (e) => e.stopPropagation());
+      });
 
       grid.querySelectorAll(".item-card").forEach((card) => {
         const openItem = () => {
@@ -255,15 +290,13 @@
     title.textContent = item.name;
     desc.textContent = item.desc;
 
+    const action = getActionLink(cat, item);
     if (cat && cat.ctaType === "whatsapp") {
-      cta.textContent = "Perguntar no WhatsApp";
-      cta.href = `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(
-        `Olá! Vi ${item.name} no site da Amarena e gostaria de saber mais.`
-      )}`;
+      cta.textContent = cat.id === "tortas" ? "Encomendar no WhatsApp" : "Perguntar no WhatsApp";
     } else {
       cta.textContent = "Pedir no App Agora";
-      cta.href = config.appUrl;
     }
+    applyLinkAttrs(cta, action);
 
     lb.hidden = false;
     document.body.style.overflow = "hidden";

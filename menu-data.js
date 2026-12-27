@@ -23,6 +23,7 @@ window.AMARENA_CATEGORIES = [
     summary: "Textura ultra cremosa feita com ingredientes selecionados, servida no copo, casquinha ou pote para levar.",
     ctaLabel: "Ver valores e pedir no App",
     ctaType: "app",
+    appHash: "#sorvete",
     items: [
       {
         name: "Ferrero Rocher",
@@ -74,8 +75,9 @@ window.AMARENA_CATEGORIES = [
     eyebrow: "Cremoso & bem recheado",
     cover: "assets/images/vitrine/acai-barca.jpg",
     summary: "Do copo oficial Amarena com sorvete grátis às montagens especiais na loja: Barca, Vulcão e Banheirinha de Açaí.",
-    ctaLabel: "Montar meu Açaí no App",
+    ctaLabel: "Pedir Açaí no App",
     ctaType: "app",
+    appHash: "#acai",
     items: [
       {
         name: "Barca de Açaí",
@@ -305,6 +307,7 @@ window.AMARENA_CATEGORIES = [
     summary: "Ultra cremosos, preparados na hora com nosso próprio sorvete artesanal, caldas nobres e chantilly.",
     ctaLabel: "Pedir Milkshake no App",
     ctaType: "app",
+    appHash: "#milkshake",
     items: [
       {
         name: "Milkshakes no Copo Amarena",
@@ -346,6 +349,7 @@ window.AMARENA_CATEGORIES = [
     summary: "Picolés artesanais de frutas e ao leite, além da linha Zero Lactose refrescante feita com frutas naturais.",
     ctaLabel: "Ver opções no App",
     ctaType: "app",
+    appHash: "#picole",
     items: [
       {
         name: "Picolé Cremoso de Morango",
@@ -377,6 +381,98 @@ window.AMARENA_CATEGORIES = [
     extraFlavors: [
       "Zero Lactose: Limão, Morango, Abacaxi c/ Hortelã, Uva, Pink Lemonade, Mirtilo, Tangerina c/ Manjericão, Melão c/ Água de Coco, Maracujá c/ Gengibre",
       "Picolés ao Leite, Especiais & Gourmet na loja e no App"
+    ]
+  },
+  {
+    id: "potes",
+    label: "Potes de 1,5 L para Casa",
+    shortLabel: "Potes 1,5L",
+    eyebrow: "Prontos para levar",
+    cover: "assets/images/vitrine/pote-ninho-trufado.jpg",
+    summary: "Potes artesanais de 1,5 L montados e cremosos para dividir com a família em casa — peça direto no App.",
+    ctaLabel: "Pedir Potes no App",
+    ctaType: "app",
+    appHash: "#potes",
+    items: [
+      {
+        name: "Pote Ninho Trufado 1,5 L",
+        tag: "Mais pedido",
+        desc: "Sorvete cremoso de leite Ninho mesclado com trufa de chocolate.",
+        image: "assets/images/vitrine/pote-ninho-trufado.jpg",
+        studio: true
+      },
+      {
+        name: "Pote Chocotella 1,5 L",
+        tag: "Favorito",
+        desc: "Chocolate cremoso intenso com creme de avelã irresistível.",
+        image: "assets/images/vitrine/pote-chocotella.jpg",
+        studio: true
+      },
+      {
+        name: "Pote Maracujá 1,5 L",
+        tag: "Refrescante",
+        desc: "Sabor marcante da fruta natural com polpa cremosa de maracujá.",
+        image: "assets/images/vitrine/pote-maracuja.jpg",
+        studio: true
+      },
+      {
+        name: "Pote Flocos 1,5 L",
+        tag: "Clássico",
+        desc: "Creme suave de nata repleto de flocos crocantes de chocolate.",
+        image: "assets/images/vitrine/pote-flocos.jpg",
+        studio: true
+      },
+      {
+        name: "Pote Morango Ninho 1,5 L",
+        tag: "Especial",
+        desc: "Combinação equilibrada de morango cremoso com toque de leite Ninho.",
+        image: "assets/images/vitrine/pote-morango-ninho.jpg",
+        studio: true
+      },
+      {
+        name: "Pote Açaí Amarena 1,5 L",
+        tag: "Energia",
+        desc: "Açaí cremoso de verdade em pote família para montar como quiser em casa.",
+        image: "assets/images/vitrine/pote-acai.jpg",
+        studio: true
+      }
+    ],
+    extraFlavors: [
+      "Também temos Potes Personalizados no App — escolha até 3 sabores da nossa vitrine!"
+    ]
+  },
+  {
+    id: "tortas",
+    label: "Tortas de Sorvete",
+    shortLabel: "Tortas",
+    eyebrow: "Sob encomenda",
+    cover: "assets/images/vitrine/torta-redonda-morango-chocolate.jpg",
+    summary: "Sobremesa perfeita para festas e almoços em família! Escolha o sabor e o recheio — faça sua encomenda com no mínimo 3 dias de antecedência.",
+    ctaLabel: "Encomendar Torta no WhatsApp",
+    ctaType: "whatsapp",
+    cardCtaLabel: "Encomendar",
+    items: [
+      {
+        name: "Torta Redonda Morango & Ganache",
+        tag: "Sob encomenda",
+        desc: "Torta de sorvete decorada com chantilly, calda de chocolate e cerejas — escolha seu sabor e recheio.",
+        image: "assets/images/vitrine/torta-redonda-morango-chocolate.jpg"
+      },
+      {
+        name: "Tortas na Travessa — Oreo & Chocolate",
+        tag: "Favorita",
+        desc: "Camadas generosas de sorvete cremoso com cobertura de ganache, chantilly, Oreo e cerejas.",
+        image: "assets/images/vitrine/torta-travessa-oreo-chocolate.jpg"
+      },
+      {
+        name: "Torta Especial de Festa",
+        tag: "Personalizada",
+        desc: "Feita sob medida para aniversários e celebrações em Passos — encomende com 3 dias de antecedência.",
+        image: "assets/images/vitrine/torta-sorvete-limpa.jpg"
+      }
+    ],
+    extraFlavors: [
+      "Encomendas com no mínimo 3 dias de antecedência pelo WhatsApp (35) 99847-1089"
     ]
   }
 ];
