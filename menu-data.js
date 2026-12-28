@@ -443,15 +443,27 @@ window.AMARENA_CATEGORIES = [
   },
   {
     id: "tortas",
-    label: "Tortas de Sorvete",
-    shortLabel: "Tortas",
-    eyebrow: "Sob encomenda",
+    label: "Tortas & Mini Tortas de Sorvete",
+    shortLabel: "Tortas & Mini",
+    eyebrow: "Festas & individuais",
     cover: "assets/images/vitrine/torta-redonda-morango-chocolate.jpg",
-    summary: "Sobremesa perfeita para festas e almoços em família! Escolha o sabor e o recheio — faça sua encomenda com no mínimo 3 dias de antecedência.",
-    ctaLabel: "Encomendar Torta no WhatsApp",
+    summary: "Tortas grandes sob encomenda (mínimo 3 dias de antecedência) e Mini Tortas individuais perfeitas para matar a vontade na hora!",
+    ctaLabel: "Pedir / Encomendar no WhatsApp",
     ctaType: "whatsapp",
-    cardCtaLabel: "Encomendar",
+    cardCtaLabel: "Pedir / Encomendar",
     items: [
+      {
+        name: "Mini Torta Morango & Ganache",
+        tag: "Individual",
+        desc: "Mini torta de sorvete individual com ganache de chocolate, calda de morango, chantilly e cerejas.",
+        image: "assets/images/vitrine/mini-torta-morango-ganache.jpg"
+      },
+      {
+        name: "Mini Torta Oreo & Chocolate",
+        tag: "Individual",
+        desc: "Mini torta cremosa em camadas de chocolate e Ninho com Oreo, chantilly e cerejas.",
+        image: "assets/images/vitrine/mini-torta-oreo-chocolate.jpg"
+      },
       {
         name: "Torta Redonda Morango & Ganache",
         tag: "Sob encomenda",
@@ -472,7 +484,8 @@ window.AMARENA_CATEGORIES = [
       }
     ],
     extraFlavors: [
-      "Encomendas com no mínimo 3 dias de antecedência pelo WhatsApp (35) 99847-1089"
+      "Tortas grandes: encomendas com no mínimo 3 dias de antecedência pelo WhatsApp (35) 99847-1089",
+      "Mini Tortas individuais: consulte os sabores disponíveis do dia!"
     ]
   }
 ];
