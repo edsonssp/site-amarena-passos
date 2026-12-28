@@ -443,49 +443,43 @@ window.AMARENA_CATEGORIES = [
   },
   {
     id: "tortas",
-    label: "Tortas & Mini Tortas de Sorvete",
+    label: "Tortas por Quilo & Mini Tortas",
     shortLabel: "Tortas & Mini",
-    eyebrow: "Festas & individuais",
+    eyebrow: "Sob encomenda & individuais",
     cover: "assets/images/vitrine/torta-redonda-morango-chocolate.jpg",
-    summary: "Tortas grandes sob encomenda (mínimo 3 dias de antecedência) e Mini Tortas individuais perfeitas para matar a vontade na hora!",
+    summary: "Tortas grandes vendidas por quilo com sabores personalizados (encomenda com no mínimo 3 dias de antecedência) e Mini Torta de Mousse de Chocolate e Maracujá!",
     ctaLabel: "Pedir / Encomendar no WhatsApp",
     ctaType: "whatsapp",
     cardCtaLabel: "Pedir / Encomendar",
     items: [
       {
-        name: "Mini Torta Morango & Ganache",
+        name: "Mini Torta Mousse de Chocolate & Maracujá",
         tag: "Individual",
-        desc: "Mini torta de sorvete individual com ganache de chocolate, calda de morango, chantilly e cerejas.",
-        image: "assets/images/vitrine/mini-torta-morango-ganache.jpg"
+        desc: "Camadas cremosas de mousse de chocolate e creme suave, coberta com calda de maracujá e fios de ganache.",
+        image: "assets/images/vitrine/mini-torta-mousse-chocolate-maracuja.jpg"
       },
       {
-        name: "Mini Torta Oreo & Chocolate",
-        tag: "Individual",
-        desc: "Mini torta cremosa em camadas de chocolate e Ninho com Oreo, chantilly e cerejas.",
-        image: "assets/images/vitrine/mini-torta-oreo-chocolate.jpg"
-      },
-      {
-        name: "Torta Redonda Morango & Ganache",
-        tag: "Sob encomenda",
-        desc: "Torta de sorvete decorada com chantilly, calda de chocolate e cerejas — escolha seu sabor e recheio.",
+        name: "Torta Redonda por Quilo — Personalizada",
+        tag: "Por kg · Encomenda",
+        desc: "Escolha o sabor e o recheio da sua festa! Decorada com chantilly, ganache e cerejas (mínimo 3 dias de antecedência).",
         image: "assets/images/vitrine/torta-redonda-morango-chocolate.jpg"
       },
       {
-        name: "Tortas na Travessa — Oreo & Chocolate",
-        tag: "Favorita",
-        desc: "Camadas generosas de sorvete cremoso com cobertura de ganache, chantilly, Oreo e cerejas.",
+        name: "Tortas na Travessa por Quilo — Oreo & Chocolate",
+        tag: "Por kg · Favorita",
+        desc: "Camadas generosas personalizadas do jeito que você escolher, com chantilly, Oreo e cerejas (mínimo 3 dias).",
         image: "assets/images/vitrine/torta-travessa-oreo-chocolate.jpg"
       },
       {
-        name: "Torta Especial de Festa",
-        tag: "Personalizada",
-        desc: "Feita sob medida para aniversários e celebrações em Passos — encomende com 3 dias de antecedência.",
+        name: "Torta Especial de Festa por Quilo",
+        tag: "Por kg · Personalizada",
+        desc: "Feita sob medida nos seus sabores favoritos para aniversários e celebrações em Passos.",
         image: "assets/images/vitrine/torta-sorvete-limpa.jpg"
       }
     ],
     extraFlavors: [
-      "Tortas grandes: encomendas com no mínimo 3 dias de antecedência pelo WhatsApp (35) 99847-1089",
-      "Mini Tortas individuais: consulte os sabores disponíveis do dia!"
+      "Tortas grandes: vendidas por quilo com sabores personalizados — encomendar com no mínimo 3 dias de antecedência no WhatsApp (35) 99847-1089",
+      "Mini Torta individual: Mousse de Chocolate com Maracujá!"
     ]
   }
 ];
